@@ -1,0 +1,44 @@
+<template>
+<div class="card">
+<img :src="sprite" :alt="nombre" class="sprite" />
+<h3>{{ nombre }}</h3>
+<span class="tipo">{{ tipo }}</span>
+</div>
+</template>
+
+
+<script setup>
+defineProps({
+nombre: String,
+sprite: String,
+tipo: String
+})
+</script>
+
+
+<style scoped>
+.card {
+width: 150px;
+border: 1px solid #ccc;
+border-radius: 10px;
+padding: 10px;
+text-align: center;
+background: #f9f9f9;
+}
+
+
+.sprite {
+width: 96px;
+height: 96px;
+}
+
+
+.tipo {
+display: inline-block;
+margin-top: 5px;
+padding: 2px 8px;
+border-radius: 12px;
+background: #eee;
+font-size: 0.8rem;
+}
+</style>
